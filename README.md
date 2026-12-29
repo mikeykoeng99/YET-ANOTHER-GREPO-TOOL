@@ -1,0 +1,1 @@
+Free to use anything code wise from this although I'd appreciate proper credits,what i would suggest is adding an AI harness to humanize the activity timers as much as possible,on commands make retries slower if you want to avoid bans
